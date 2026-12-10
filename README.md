@@ -91,3 +91,9 @@ Estudiante de Ingeniería en Sistemas Computacionales — ITESI
 [Perfil de GitHub](https://github.com/Jessica155-cr)
 
 Proyecto académico — Desarrollo Web Profesional, Unidad 3, 2026.
+
+## Currículum Vitae
+
+Consulta mi currículum profesional en formato Harvard.
+
+[Descargar CV en PDF](./CV.pdf)
