@@ -1,0 +1,1372 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jessica Vázquez García | Portafolio y CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --lila-principal: #8E6CEF;
+      --morado-oscuro: #6D4AC4;
+      --rosa-secundario: #F4A6C8;
+      --rosa-acento: #E57BA8;
+      --rosa-intenso: #DF669B;
+      --fondo-principal: #FAF8FC;
+      --superficie-tarjeta: #F3EEFA;
+      --borde-suave: #E4D9F5;
+      --texto-principal: #262230;
+      --texto-secundario: #5A536A;
+      --blanco: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(244, 166, 200, 0.36) 0%, transparent 42%),
+        radial-gradient(circle at 88% 18%, rgba(142, 108, 239, 0.30) 0%, transparent 45%),
+        radial-gradient(circle at 50% 62%, rgba(229, 123, 168, 0.18) 0%, transparent 50%),
+        linear-gradient(160deg, #FDF4F9 0%, #F4EEFC 48%, #FCEBF4 100%);
+      background-attachment: fixed;
+      color: var(--texto-principal);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Poppins', sans-serif;
+      color: var(--texto-principal);
+    }
+
+    /* Navegación */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(253, 244, 249, 0.90);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--borde-suave);
+    }
+
+    .nav-container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--morado-oscuro);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .logo span {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--rosa-intenso), var(--lila-principal));
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.3rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--texto-secundario);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--morado-oscuro);
+    }
+
+    /* Contenedor general */
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    section {
+      border-bottom: 1px solid rgba(228, 217, 245, 0.85);
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: linear-gradient(135deg, #FCE4EF, #EFE6FC);
+      color: var(--morado-oscuro);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 0.32rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--rosa-secundario);
+      margin-bottom: 0.75rem;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      font-size: 1.9rem;
+      margin-bottom: 0.6rem;
+      color: var(--texto-principal);
+    }
+
+    .section-subtitle {
+      color: var(--texto-secundario);
+      max-width: 680px;
+      margin-bottom: 2.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, rgba(252, 226, 239, 0.78) 0%, rgba(235, 223, 252, 0.82) 55%, rgba(250, 213, 233, 0.78) 100%);
+      padding: 5.5rem 1.5rem;
+    }
+
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero h1 {
+      font-size: 2.6rem;
+      line-height: 1.2;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, var(--morado-oscuro), var(--rosa-intenso));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-role {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--rosa-intenso);
+      margin-bottom: 1.2rem;
+    }
+
+    .hero p {
+      color: var(--texto-secundario);
+      font-size: 1.02rem;
+      margin-bottom: 2rem;
+      max-width: 600px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--morado-oscuro), var(--lila-principal));
+      color: var(--blanco);
+      padding: 0.8rem 1.5rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(109, 74, 196, 0.22);
+      transition: transform 0.15s ease, filter 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background-color: rgba(255, 255, 255, 0.75);
+      color: var(--morado-oscuro);
+      padding: 0.8rem 1.5rem;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1.5px solid var(--rosa-acento);
+      transition: background-color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .btn-secondary:hover {
+      background-color: #FCEAF2;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid var(--rosa-secundario);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 14px 32px rgba(142, 108, 239, 0.14);
+      text-align: center;
+    }
+
+    .avatar-photo {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 1.2rem;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: 50% 32%;
+      transform: scale(1.18);
+      transform-origin: 50% 35%;
+      display: block;
+      border: 4px solid transparent;
+      background:
+        linear-gradient(var(--blanco), var(--blanco)) padding-box,
+        linear-gradient(135deg, var(--rosa-intenso), var(--lila-principal)) border-box;
+      box-shadow: 0 8px 20px rgba(142, 108, 239, 0.25);
+    }
+
+    .hero-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .hero-card p {
+      font-size: 0.9rem;
+      color: var(--texto-secundario);
+      margin-bottom: 1rem;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      justify-content: center;
+    }
+
+    .pill {
+      background: linear-gradient(135deg, #F8EFFD, #FCE8F1);
+      color: var(--morado-oscuro);
+      border: 1px solid var(--borde-suave);
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    /* Sobre mí y Valores */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 2rem;
+    }
+
+    .card {
+      background-color: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--borde-suave);
+      border-radius: 14px;
+      padding: 1.75rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 24px rgba(109, 74, 196, 0.1);
+    }
+
+    .card-soft {
+      background: linear-gradient(160deg, rgba(243, 238, 250, 0.95), rgba(252, 232, 242, 0.92));
+      border: 1px solid var(--rosa-secundario);
+      border-radius: 14px;
+      padding: 1.75rem;
+    }
+
+    .card h3, .card-soft h3 {
+      font-size: 1.15rem;
+      color: var(--morado-oscuro);
+      margin-bottom: 0.8rem;
+    }
+
+    .card p + p {
+      margin-top: 0.9rem;
+    }
+
+    .values-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .values-list li {
+      background: rgba(255, 255, 255, 0.92);
+      padding: 0.9rem 1rem;
+      border-radius: 10px;
+      border-left: 4px solid var(--rosa-acento);
+      font-size: 0.93rem;
+    }
+
+    .values-list strong {
+      display: block;
+      color: var(--texto-principal);
+      margin-bottom: 0.2rem;
+    }
+
+    /* Trayectoria (Línea del tiempo) */
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+      border-left: 3px solid var(--rosa-acento);
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--borde-suave);
+      border-radius: 12px;
+      padding: 1.3rem 1.5rem;
+    }
+
+    .timeline-item::before {
+      content: "";
+      position: absolute;
+      left: -2.55rem;
+      top: 1.45rem;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: var(--lila-principal);
+      border: 3px solid var(--fondo-principal);
+      box-shadow: 0 0 0 2px var(--rosa-acento);
+    }
+
+    .timeline-date {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--morado-oscuro);
+      background: linear-gradient(135deg, #F3EEFA, #FCEAF2);
+      padding: 0.2rem 0.7rem;
+      border-radius: 6px;
+      margin-bottom: 0.45rem;
+    }
+
+    .timeline-item h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .timeline-item p {
+      font-size: 0.94rem;
+      color: var(--texto-secundario);
+    }
+
+    /* Proyectos y Gustos */
+    .hobbies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .hobby-card {
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--borde-suave);
+      border-top: 4px solid var(--rosa-acento);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hobby-card:nth-child(even) {
+      border-top-color: var(--lila-principal);
+    }
+
+    .hobby-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 26px rgba(142, 108, 239, 0.14);
+    }
+
+    .hobby-img {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--borde-suave);
+    }
+
+    .hobby-body {
+      padding: 1.3rem 1.4rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .hobby-badge {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--morado-oscuro);
+      background-color: #FCEAF2;
+      border: 1px solid var(--rosa-secundario);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.55rem;
+      width: fit-content;
+    }
+
+    .hobby-card h3 {
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .hobby-card p {
+      font-size: 0.92rem;
+      color: var(--texto-secundario);
+      flex: 1;
+    }
+
+    .project-meta-row {
+      margin-top: 0.9rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .project-actions-row {
+      margin-top: 1rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    .project-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--morado-oscuro);
+      text-decoration: none;
+    }
+
+    .project-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Habilidades */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .skill-tag {
+      background: rgba(255, 255, 255, 0.95);
+      border: 1px solid var(--rosa-secundario);
+      color: var(--texto-principal);
+      font-size: 0.83rem;
+      padding: 0.3rem 0.75rem;
+      border-radius: 8px;
+    }
+
+    /* Contacto */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .contact-form-card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1.5px solid var(--rosa-secundario);
+      border-radius: 16px;
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.3rem;
+    }
+
+    .form-field label {
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    .form-field input,
+    .form-field textarea {
+      width: 100%;
+      padding: 0.7rem 0.85rem;
+      border: 1px solid var(--borde-suave);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.92rem;
+      background: var(--blanco);
+    }
+
+    .form-error {
+      color: #C92A54;
+      font-size: 0.8rem;
+      min-height: 1rem;
+    }
+
+    .form-ok {
+      color: #2B7A56;
+      font-size: 0.88rem;
+      font-weight: 600;
+    }
+
+    /* Modal de proyecto */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(38, 34, 48, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.25rem;
+      z-index: 200;
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      position: relative;
+      width: 100%;
+      max-width: 620px;
+      max-height: 88vh;
+      overflow-y: auto;
+      background: var(--blanco);
+      border: 2px solid var(--rosa-secundario);
+      border-radius: 18px;
+      padding: 1.8rem;
+      box-shadow: 0 18px 40px rgba(38, 34, 48, 0.25);
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--borde-suave);
+      background: var(--superficie-tarjeta);
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+
+    .modal-box h3 {
+      font-size: 1.3rem;
+      margin: 0.35rem 0 0.75rem;
+    }
+
+    .modal-box h4 {
+      font-size: 0.98rem;
+      color: var(--morado-oscuro);
+      margin-top: 0.9rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .modal-box p {
+      font-size: 0.92rem;
+      color: var(--texto-secundario);
+    }
+
+    /* CURRÍCULUM ESTILO HARVARD */
+    .cv-wrapper {
+      background: linear-gradient(145deg, rgba(243, 238, 250, 0.92), rgba(252, 232, 242, 0.92));
+      padding: 2.5rem;
+      border-radius: 18px;
+      border: 1px solid var(--rosa-secundario);
+    }
+
+    .cv-toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .harvard-cv {
+      background: #FFFFFF;
+      color: #111111;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 3rem 3.2rem;
+      border: 1px solid #DCD6E8;
+      box-shadow: 0 10px 30px rgba(38, 34, 48, 0.08);
+      font-family: "Times New Roman", Times, Georgia, serif;
+      line-height: 1.42;
+    }
+
+    .harvard-header {
+      text-align: center;
+      margin-bottom: 1.1rem;
+    }
+
+    .harvard-header h2 {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: #111111;
+      margin-bottom: 0.25rem;
+    }
+
+    .harvard-contact {
+      font-size: 0.95rem;
+      color: #222222;
+    }
+
+    .harvard-section {
+      margin-top: 1rem;
+    }
+
+    .harvard-section-title {
+      font-family: "Times New Roman", Times, Georgia, serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #111111;
+      border-bottom: 1.5px solid #111111;
+      padding-bottom: 2px;
+      margin-bottom: 0.55rem;
+    }
+
+    .harvard-entry {
+      margin-bottom: 0.75rem;
+    }
+
+    .harvard-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .harvard-org {
+      font-weight: 700;
+      font-size: 0.98rem;
+    }
+
+    .harvard-loc {
+      font-size: 0.95rem;
+    }
+
+    .harvard-role {
+      font-style: italic;
+      font-size: 0.96rem;
+    }
+
+    .harvard-date {
+      font-style: italic;
+      font-size: 0.95rem;
+    }
+
+    .harvard-list {
+      margin-left: 1.3rem;
+      margin-top: 0.25rem;
+      font-size: 0.95rem;
+    }
+
+    .harvard-list li {
+      margin-bottom: 0.2rem;
+    }
+
+    .harvard-skills p {
+      font-size: 0.95rem;
+      margin-bottom: 0.25rem;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, rgba(252, 232, 242, 0.9), rgba(243, 238, 250, 0.92));
+      text-align: center;
+      padding: 2.2rem 1.5rem;
+      color: var(--texto-secundario);
+      font-size: 0.9rem;
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      .harvard-cv, .harvard-cv * {
+        visibility: visible;
+      }
+      .harvard-cv {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        max-width: 100%;
+        border: none;
+        box-shadow: none;
+        padding: 0.5in;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .hero-inner, .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero h1 {
+        font-size: 2.1rem;
+      }
+      .harvard-cv {
+        padding: 1.8rem 1.3rem;
+      }
+      .cv-wrapper {
+        padding: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header>
+    <div class="nav-container">
+      <a href="#inicio" class="logo"><span></span>Jessica Vázquez García</a>
+      <nav>
+        <ul>
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#trayectoria">Trayectoria</a></li>
+          <li><a href="#gustos">Gustos y Pasatiempos</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#curriculum">Currículum Harvard</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+      <div class="hero-inner">
+        <div>
+          <span class="section-tag">Portafolio Personal y Profesional</span>
+          <h1>Hola, soy <span>Jessica Vázquez García</span></h1>
+          <p class="hero-role">Estudiante de Ingeniería en Sistemas Computacionales | Enfoque en Análisis, Optimización de Procesos e Infraestructura</p>
+          <p>
+            Construyo soluciones desde las bases con orden, rigor lógico y resiliencia. Analizo procesos, organizo proyectos y desarrollo herramientas prácticas con documentación clara.
+          </p>
+          <div class="hero-buttons">
+            <a href="#curriculum" class="btn-primary">Ver Currículum Harvard</a>
+            <a href="#proyectos" class="btn-secondary">Ver Proyectos</a>
+            <a href="https://github.com/Jessica155-cr" target="_blank" rel="noopener noreferrer" class="btn-secondary">GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="Imagen_jessica.jpeg"
+            onerror="this.onerror=null;this.src='Imagen_jessica.jpg';this.onerror=function(){this.src='assets/Imagen_jessica.jpeg';};"
+            alt="Retrato de Jessica Vázquez García"
+            class="avatar-photo"
+          />
+          <h3>Jessica Vázquez García</h3>
+          <p>Irapuato, Guanajuato • ITESI</p>
+          <div class="pill-group">
+            <span class="pill">Análisis de Procesos</span>
+            <span class="pill">Investigación de Operaciones</span>
+            <span class="pill">Redes e Infraestructura</span>
+            <span class="pill">Documentación</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="sobre-mi">
+      <div class="container">
+        <span class="section-tag">Identidad y Valores</span>
+        <h2 class="section-title">Sobre mí</h2>
+        <p class="section-subtitle">Mi historia, mi forma de pensar y lo que me impulsa tanto en la ingeniería como en mi vida personal.</p>
+
+        <div class="about-grid">
+          <div class="card">
+            <h3>Quién soy y mi visión a futuro</h3>
+            <p>
+              Nací el 18 de julio de 2005 en Irapuato, Guanajuato, dentro de una familia unida junto a mis padres, mis abuelos paternos y mis tres hermanas menores (Lupita, Maty y Brenda). Actualmente estudio Ingeniería en Sistemas Computacionales en el Instituto Tecnológico Superior de Irapuato (ITESI).
+            </p>
+            <p>
+              Me considero una persona disciplinada, observadora y con una perspectiva clara de mis metas. Dentro de mi carrera descubrí mi afinidad por el análisis lógico, la organización de proyectos, las redes y la optimización de procesos —como en Investigación de Operaciones—, más allá de la programación pura.
+            </p>
+            <p>
+              Valoro profundamente el cuidado de la salud mental, los límites sanos y mi independencia. Mi meta es consolidarme profesionalmente en áreas de análisis, infraestructura o gestión de proyectos, y cumplir mi sueño de viajar y conocer distintas culturas alrededor del mundo.
+            </p>
+          </div>
+
+          <div class="card-soft">
+            <h3>Mis fortalezas principales</h3>
+            <ul class="values-list">
+              <li>
+                <strong>Resiliencia y constancia</strong>
+                Capacidad para sostener el esfuerzo y superar etapas complejas tanto personales como académicas.
+              </li>
+              <li>
+                <strong>Ética de trabajo y responsabilidad</strong>
+                Compromiso adquirido desde muy joven en distintos entornos laborales y de apoyo comunitario.
+              </li>
+              <li>
+                <strong>Enfoque analítico y estructurado</strong>
+                Gusto por observar situaciones con calma, entender cómo funcionan los sistemas y proponer mejoras ordenadas.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de Proyectos -->
+    <section id="proyectos">
+      <div class="container">
+        <span class="section-tag">Proyectos Desarrollados</span>
+        <h2 class="section-title">Mis Proyectos</h2>
+        <p class="section-subtitle">Soluciones enfocadas en viajes y cotización, gestión de taller mecánico y orientación estudiantil.</p>
+
+        <div class="hobbies-grid">
+          <!-- Proyecto 1: Way U -->
+          <article class="hobby-card">
+            <img
+              src="wayu.jpeg"
+              onerror="this.onerror=null;this.src='wayu.jpg';this.onerror=function(){this.src='assets/wayu.jpeg';};"
+              alt="Paquetes turísticos de la agencia Way U"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Agencia de Viajes</span>
+              <h3>Way U — Paquetes y Cotización</h3>
+              <p>Plataforma de agencia de viajes con paquetes todo incluido y opciones de cotización ajustables según los gustos y preferencias de cada persona.</p>
+              <div class="project-meta-row">
+                <span class="skill-tag">Web</span>
+                <span class="skill-tag">Cotización</span>
+                <span class="skill-tag">Documentación</span>
+              </div>
+              <div class="project-actions-row">
+                <a href="https://github.com/Jessica155-cr" target="_blank" rel="noopener noreferrer" class="project-link">GitHub</a>
+                <a href="#proyectos" class="project-link">Demo</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 2: MotorCore Garage -->
+          <article class="hobby-card">
+            <img
+              src="motorcode.jpeg"
+              onerror="this.onerror=null;this.src='motorcode.jpg';this.onerror=function(){this.src='assets/motorcode.jpeg';};"
+              alt="Interfaz de MotorCore Garage para gestión de taller mecánico"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Taller Mecánico</span>
+              <h3>MotorCore Garage</h3>
+              <p>Sistema para administrar citas, bahías, alertas urgentes, estado del parque vehicular y expediente técnico por componente (aceite, filtros, frenos, llantas).</p>
+              <div class="project-meta-row">
+                <span class="skill-tag">Gestión</span>
+                <span class="skill-tag">Procesos</span>
+                <span class="skill-tag">Expediente</span>
+              </div>
+              <div class="project-actions-row">
+                <button type="button" class="btn-primary" style="padding: 0.45rem 0.9rem; font-size: 0.85rem;" id="btn-abrir-modal">Ver detalle técnico</button>
+                <a href="https://github.com/Jessica155-cr" target="_blank" rel="noopener noreferrer" class="project-link">GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Proyecto 3: Chatbot ITESI -->
+          <article class="hobby-card">
+            <img
+              src="chatbot.jpeg"
+              onerror="this.onerror=null;this.src='chatbot.jpg';this.onerror=function(){this.src='assets/chatbot.jpeg';};"
+              alt="Asistente virtual ITESI para trámites y citas"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Chatbot Escolar</span>
+              <h3>Asistente Virtual ITESI</h3>
+              <p>Chatbot informativo para estudiantes del ITESI sobre becas, residencias profesionales, servicio social, servicios escolares, titulación, tutorías y citas.</p>
+              <div class="project-meta-row">
+                <span class="skill-tag">PHP</span>
+                <span class="skill-tag">Chatbot</span>
+                <span class="skill-tag">Atención ITESI</span>
+              </div>
+              <div class="project-actions-row">
+                <a href="https://github.com/Jessica155-cr" target="_blank" rel="noopener noreferrer" class="project-link">GitHub</a>
+                <a href="#proyectos" class="project-link">Flujo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trayectoria -->
+    <section id="trayectoria">
+      <div class="container">
+        <span class="section-tag">Historia y Evolución</span>
+        <h2 class="section-title">Mi Trayectoria</h2>
+        <p class="section-subtitle">Momentos, aprendizajes y experiencias clave que han formado mi carácter y mi camino académico.</p>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="timeline-date">2005 – Infancia</span>
+            <h3>Raíces familiares en Irapuato</h3>
+            <p>Crecí rodeada del cariño de mis abuelos paternos, mis padres y mis hermanas, desarrollando unión familiar, autonomía y sentido de responsabilidad desde pequeña.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">12 y 14 años</span>
+            <h3>Primeras experiencias laborales y descubrimiento personal</h3>
+            <p>A los 12 años trabajé en un puesto de tacos y a los 14 en labores agrícolas (corte de fresa, siembra y desquelitado), aprendiendo el valor del esfuerzo y la puntualidad. En secundaria descubrí también mi pasión por el maquillaje y el hábito de la lectura.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2022 – 2024</span>
+            <h3>Resiliencia y prioridad en la salud mental</h3>
+            <p>Tras afrontar pérdidas familiares significativas en 2022 y un periodo de ansiedad y depresión al cierre de la preparatoria, busqué apoyo profesional, fortaleciendo mi estabilidad emocional y autoconocimiento.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Junio – Agosto 2024</span>
+            <h3>Área de Producción — Industrias Manufactureras MYR</h3>
+            <p>Trabajé en el área de producción durante las vacaciones de verano, fortaleciendo mi seguimiento de procesos operativos, ritmo de trabajo en planta y disciplina.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">2023 – 2024</span>
+            <h3>Labor social en JuventudesGTO</h3>
+            <p>Participé activamente en programas de apoyo comunitario, organización de actividades y asistencia a eventos del Gobierno de Guanajuato, fortaleciendo el trabajo colaborativo y el compromiso social.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-date">Actualidad</span>
+            <h3>Ingeniería en Sistemas Computacionales — ITESI</h3>
+            <p>Avanzo con firmeza en mi formación universitaria en Irapuato, enfocándome en Investigación de Operaciones, análisis de procesos, documentación de proyectos y fundamentos de redes e infraestructura.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gustos y Pasatiempos -->
+    <section id="gustos">
+      <div class="container">
+        <span class="section-tag">Más allá del código y los procesos</span>
+        <h2 class="section-title">Gustos y Pasatiempos</h2>
+        <p class="section-subtitle">Las actividades, intereses culturales y momentos que disfruto en mi tiempo libre.</p>
+
+        <div class="hobbies-grid">
+          <div class="hobby-card">
+            <img
+              src="Imagen_maquillaje.jpg"
+              onerror="this.onerror=null;this.src='Imagen_maquillaje.jpeg';this.onerror=function(){this.src='assets/Imagen_maquillaje.jpg';};"
+              alt="Colección de maquillaje y cuidado personal"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Maquillaje</span>
+              <h3>Maquillaje y cuidado personal</h3>
+              <p>Una pasión que nació en secundaria y que sigo perfeccionando con dedicación como espacio de creatividad y expresión personal.</p>
+            </div>
+          </div>
+
+          <div class="hobby-card">
+            <img
+              src="Imagen_serie.jpg"
+              onerror="this.onerror=null;this.src='Imagen_serie.jpeg';this.onerror=function(){this.src='assets/Imagen_serie.jpg';};"
+              alt="Series y dramas en pantalla"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Series</span>
+              <h3>Series, dramas y entretenimiento</h3>
+              <p>Me encanta ver series coreanas, dramas románticos e historias envolventes en mis ratos libres para desconectar y disfrutar.</p>
+            </div>
+          </div>
+
+          <div class="hobby-card">
+            <img
+              src="Imagen_libros.jpg"
+              onerror="this.onerror=null;this.src='Imagen_libros.jpeg';this.onerror=function(){this.src='assets/Imagen_libros.jpg';};"
+              alt="Libros de lectura"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Libros</span>
+              <h3>Lectura y sagas literarias</h3>
+              <p>Disfruto leer novelas, sagas y relatos que atrapan la atención, un hábito que me acompaña y nutre mi imaginación.</p>
+            </div>
+          </div>
+
+          <div class="hobby-card">
+            <img
+              src="Imagen_viajes.jpg"
+              onerror="this.onerror=null;this.src='Imagen_viajes.jpeg';this.onerror=function(){this.src='assets/Imagen_viajes.jpg';};"
+              alt="Collage de destinos y viajes por el mundo"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Viajes</span>
+              <h3>Culturas y viajes por el mundo</h3>
+              <p>Me apasiona conocer distintos lugares, culturas y paisajes; viajar y recorrer el mundo es una de mis grandes metas.</p>
+            </div>
+          </div>
+
+          <div class="hobby-card">
+            <img
+              src="Imagen_familia.jpg"
+              onerror="this.onerror=null;this.src='Imagen_familia.jpeg';this.onerror=function(){this.src='assets/Imagen_familia.jpg';};"
+              alt="Ilustración de unión familiar"
+              class="hobby-img"
+            />
+            <div class="hobby-body">
+              <span class="hobby-badge">Familia</span>
+              <h3>Unión y convivencia familiar</h3>
+              <p>Valoro profundamente el cariño, el apoyo y los momentos compartidos con mi familia, base de mi crecimiento y estabilidad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades">
+      <div class="container">
+        <span class="section-tag">Competencias</span>
+        <h2 class="section-title">Áreas Técnicas y Enfoque</h2>
+        <p class="section-subtitle">Habilidades actuales y áreas que continúo fortaleciendo dentro de mi formación en sistemas.</p>
+
+        <div class="skills-grid">
+          <div class="card-soft">
+            <h3>Análisis y Optimización de Procesos</h3>
+            <p>Planteamiento lógico de problemas y toma de decisiones estructuradas para mejorar recursos y flujos operativos.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Investigación de Operaciones</span>
+              <span class="skill-tag">Modelado de Procesos</span>
+              <span class="skill-tag">Resolución Lógica</span>
+            </div>
+          </div>
+
+          <div class="card-soft">
+            <h3>Redes e Infraestructura</h3>
+            <p>Comprensión de fundamentos de conectividad, configuración de entornos y soporte técnico básico de sistemas.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Fundamentos de Redes</span>
+              <span class="skill-tag">Infraestructura TI</span>
+              <span class="skill-tag">Soporte de Sistemas</span>
+            </div>
+          </div>
+
+          <div class="card-soft">
+            <h3>Documentación y Gestión</h3>
+            <p>Elaboración clara de reportes, manuales, planeación y seguimiento ordenado en proyectos colaborativos.</p>
+            <div class="skill-tags">
+              <span class="skill-tag">Documentación Técnica</span>
+              <span class="skill-tag">Organización de Proyectos</span>
+              <span class="skill-tag">Trabajo en Equipo</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currículum Estilo Harvard -->
+    <section id="curriculum">
+      <div class="container">
+        <span class="section-tag">Formato Académico y Profesional</span>
+        <h2 class="section-title">Currículum Vitae — Estilo Harvard</h2>
+        <p class="section-subtitle">Diseño clásico, limpio, sin columnas complejas y optimizado para filtros ATS y lectura rápida de reclutadores.</p>
+
+        <div class="cv-wrapper">
+          <div class="cv-toolbar">
+            <span style="font-size: 0.92rem; color: var(--texto-secundario);">
+              💡 Puedes imprimir o guardar tu CV en PDF directamente con el botón.
+            </span>
+            <button class="btn-primary" onclick="window.print()">🖨️ Imprimir / Guardar CV en PDF</button>
+          </div>
+
+          <article class="harvard-cv" id="harvard-cv-doc">
+            <div class="harvard-header">
+              <h2>Jessica Vázquez García</h2>
+              <div class="harvard-contact">
+                Irapuato, Guanajuato, México &bull; Tel: 4623785651 &bull; jessicavazquezgracia@gmail.com &bull; GitHub: github.com/Jessica155-cr
+              </div>
+            </div>
+
+            <div class="harvard-section">
+              <div class="harvard-section-title">Perfil Profesional</div>
+              <p style="font-size: 0.95rem;">
+                Estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico Superior de Irapuato (ITESI), con enfoque en análisis y optimización de procesos, redes, infraestructura y documentación de proyectos. Profesional responsable, constante y resiliente, con experiencia en producción, labor social y entornos operativos. Busco oportunidades de prácticas profesionales, residencias o proyectos donde pueda aportar criterio analítico, organización y compromiso.
+              </p>
+            </div>
+
+            <div class="harvard-section">
+              <div class="harvard-section-title">Educación</div>
+              <div class="harvard-entry">
+                <div class="harvard-row">
+                  <span class="harvard-org">Instituto Tecnológico Superior de Irapuato (ITESI)</span>
+                  <span class="harvard-loc">Irapuato, Guanajuato</span>
+                </div>
+                <div class="harvard-row">
+                  <span class="harvard-role">Ingeniería en Sistemas Computacionales</span>
+                  <span class="harvard-date">En curso</span>
+                </div>
+                <ul class="harvard-list">
+                  <li>Áreas de enfoque académico: Investigación de Operaciones, análisis y optimización de procesos, fundamentos de redes, infraestructura y documentación de proyectos.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="harvard-section">
+              <div class="harvard-section-title">Experiencia y Participación</div>
+
+              <div class="harvard-entry">
+                <div class="harvard-row">
+                  <span class="harvard-org">Industrias Manufactureras MYR</span>
+                  <span class="harvard-loc">Irapuato, Guanajuato</span>
+                </div>
+                <div class="harvard-row">
+                  <span class="harvard-role">Área de Producción</span>
+                  <span class="harvard-date">Junio – Agosto 2024</span>
+                </div>
+                <ul class="harvard-list">
+                  <li>Colaboré en actividades del área de producción durante el receso vacacional de verano, aplicando disciplina operativa y seguimiento de procesos.</li>
+                </ul>
+              </div>
+
+              <div class="harvard-entry">
+                <div class="harvard-row">
+                  <span class="harvard-org">JuventudesGTO — Gobierno del Estado de Guanajuato</span>
+                  <span class="harvard-loc">Irapuato, Guanajuato</span>
+                </div>
+                <div class="harvard-row">
+                  <span class="harvard-role">Participante de Labor Social y Apoyo Comunitario</span>
+                  <span class="harvard-date">2023 – 2024</span>
+                </div>
+                <ul class="harvard-list">
+                  <li>Colaboré en iniciativas de trabajo social y apoyo comunitario en coordinación con equipos juveniles locales.</li>
+                  <li>Apoyé en la logística, organización y asistencia a eventos institucionales del programa.</li>
+                </ul>
+              </div>
+
+              <div class="harvard-entry">
+                <div class="harvard-row">
+                  <span class="harvard-org">Proyectos Académicos de Ingeniería en Sistemas (ITESI)</span>
+                  <span class="harvard-loc">Irapuato, Guanajuato</span>
+                </div>
+                <div class="harvard-row">
+                  <span class="harvard-role">Análisis de Procesos, Gestión y Documentación</span>
+                  <span class="harvard-date">En curso</span>
+                </div>
+                <ul class="harvard-list">
+                  <li>Participé en proyectos como Way U (agencia de viajes y cotización), MotorCore Garage (gestión de taller mecánico) y Asistente Virtual ITESI.</li>
+                  <li>Estructuré documentación técnica, flujos de procesos y modelos de Investigación de Operaciones.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="harvard-section">
+              <div class="harvard-section-title">Habilidades e Idiomas</div>
+              <div class="harvard-skills">
+                <p><strong>Análisis y Gestión:</strong> Investigación de Operaciones, análisis lógico, optimización de procesos, documentación técnica y organización de proyectos.</p>
+                <p><strong>Sistemas y Redes:</strong> Fundamentos de redes, configuración básica de entornos, infraestructura de TI y soporte técnico.</p>
+                <p><strong>Competencias Personales:</strong> Resiliencia, responsabilidad, comunicación clara, atención al detalle y trabajo colaborativo.</p>
+                <p><strong>Idiomas:</strong> Español (Nativo) &bull; Inglés (Básico / En formación).</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+      <div class="container">
+        <span class="section-tag">Contacto Directo</span>
+        <h2 class="section-title">Contacto</h2>
+        <p class="section-subtitle">Envíame un mensaje o consulta mis enlaces profesionales.</p>
+
+        <div class="contact-grid">
+          <div class="card-soft">
+            <h3>Enlaces Profesionales</h3>
+            <ul class="values-list" style="margin-top: 0.75rem;">
+              <li><strong>Correo:</strong> <a href="mailto:jessicavazquezgracia@gmail.com" class="project-link">jessicavazquezgracia@gmail.com</a></li>
+              <li><strong>Teléfono:</strong> <a href="tel:4623785651" class="project-link">4623785651</a></li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/Jessica155-cr" target="_blank" rel="noopener noreferrer" class="project-link">github.com/Jessica155-cr</a></li>
+            </ul>
+          </div>
+
+          <form id="form-contacto" class="contact-form-card" novalidate>
+            <div class="form-field">
+              <label for="c-nombre">Nombre</label>
+              <input type="text" id="c-nombre" placeholder="Tu nombre" />
+              <span class="form-error" id="err-nombre"></span>
+            </div>
+            <div class="form-field">
+              <label for="c-correo">Correo electrónico</label>
+              <input type="email" id="c-correo" placeholder="correo@ejemplo.com" />
+              <span class="form-error" id="err-correo"></span>
+            </div>
+            <div class="form-field">
+              <label for="c-mensaje">Mensaje</label>
+              <textarea id="c-mensaje" rows="4" placeholder="Escribe tu mensaje..."></textarea>
+              <span class="form-error" id="err-mensaje"></span>
+            </div>
+            <button type="submit" class="btn-primary">Enviar mensaje</button>
+            <p class="form-ok" id="ok-contacto"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Detalle MotorCore Garage -->
+  <div class="modal-overlay" id="modal-motorcore" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="titulo-modal">
+      <button type="button" class="modal-close-btn" id="btn-cerrar-modal" aria-label="Cerrar">&times;</button>
+      <span class="hobby-badge">Detalle de Proyecto</span>
+      <h3 id="titulo-modal">MotorCore Garage</h3>
+      <p>Sistema para administrar citas, bahías, alertas urgentes y expedientes de mantenimiento vehicular.</p>
+
+      <h4>Arquitectura</h4>
+      <p>Módulos organizados para agenda diaria y ocupación de bahías, estado general del parque vehicular y ficha de componentes (aceite, filtros, frenos, llantas).</p>
+
+      <h4>Retos técnicos superados</h4>
+      <p>Claridad en los estados del servicio (programada, recibida, en proceso, lista, entregada) y visualización rápida de vida útil restante por kilometraje.</p>
+
+      <h4>Resultados</h4>
+      <p>Mayor orden operativo en el seguimiento de servicios y prevención oportuna de mantenimientos en el taller.</p>
+    </div>
+  </div>
+
+  <!-- Pie de página -->
+  <footer>
+    <p><strong>Jessica Vázquez García</strong> &bull; Irapuato, Guanajuato</p>
+    <p style="margin-top: 0.3rem; font-size: 0.83rem;">Portafolio Web y Currículum Estilo Harvard</p>
+  </footer>
+
+  <script>
+    const modal = document.getElementById("modal-motorcore");
+    const btnAbrir = document.getElementById("btn-abrir-modal");
+    const btnCerrar = document.getElementById("btn-cerrar-modal");
+
+    if (btnAbrir && modal) {
+      btnAbrir.addEventListener("click", () => {
+        modal.classList.add("open");
+        modal.setAttribute("aria-hidden", "false");
+      });
+    }
+
+    if (btnCerrar && modal) {
+      btnCerrar.addEventListener("click", () => {
+        modal.classList.remove("open");
+        modal.setAttribute("aria-hidden", "true");
+      });
+    }
+
+    if (modal) {
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal.classList.remove("open");
+          modal.setAttribute("aria-hidden", "true");
+        }
+      });
+    }
+
+    const formContacto = document.getElementById("form-contacto");
+    if (formContacto) {
+      formContacto.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const nombre = document.getElementById("c-nombre").value.trim();
+        const correo = document.getElementById("c-correo").value.trim();
+        const mensaje = document.getElementById("c-mensaje").value.trim();
+
+        const errNombre = document.getElementById("err-nombre");
+        const errCorreo = document.getElementById("err-correo");
+        const errMensaje = document.getElementById("err-mensaje");
+        const okContacto = document.getElementById("ok-contacto");
+
+        errNombre.textContent = "";
+        errCorreo.textContent = "";
+        errMensaje.textContent = "";
+        okContacto.textContent = "";
+
+        let valido = true;
+        if (nombre.length < 2) {
+          errNombre.textContent = "Escribe tu nombre.";
+          valido = false;
+        }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(correo)) {
+          errCorreo.textContent = "Ingresa un correo válido.";
+          valido = false;
+        }
+        if (mensaje.length < 10) {
+          errMensaje.textContent = "Escribe un mensaje de al menos 10 caracteres.";
+          valido = false;
+        }
+
+        if (valido) {
+          okContacto.textContent = "Mensaje validado correctamente.";
+          formContacto.reset();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
